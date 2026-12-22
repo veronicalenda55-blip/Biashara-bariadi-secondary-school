@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Veronica Jidai Lenda" />
+  <title>BIASHARA BARIADI Secondary School | S2956</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#mwanzo" class="brand">
+        <span class="brand-badge">S2956</span>
+        <div>
+          <span class="brand-title">BIASHARA BARIADI</span>
+          <span class="brand-sub">Secondary School</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Fungua menyu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#mwanzo">Mwanzo</a>
+        <a href="#kuhusu">Kuhusu Shule</a>
+        <a href="#taaluma">Taaluma</a>
+        <a href="#kujiunga">Kujiunga</a>
+        <a href="#gharama">Gharama</a>
+        <a href="#mawasiliano">Mawasiliano</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="mwanzo" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Shule ya Serikali ya Kutwa · Kidato cha I–IV</span>
+          <h1>BIASHARA BARIADI Secondary School</h1>
+          <p class="motto">Nidhamu, Bidii na Elimu Bora kwa Maendeleo ya Taifa.</p>
+          <p class="intro-text">
+            Karibu katika tovuti ya BIASHARA BARIADI Secondary School. Sisi ni shule ya serikali ya kutwa ya Kidato cha Kwanza hadi cha Nne, iliyopo Kata ya Sima, Halmashauri ya Mji wa Bariadi, Mkoa wa Simiyu. Tumejikita katika kujenga mazingira bora ya kujifunzia, maadili na ufaulu wa kitaaluma.
+          </p>
+          <p class="reg-meta">
+            <strong>Kituo cha NECTA:</strong> S2956 &nbsp;•&nbsp; <strong>Halmashauri:</strong> Bariadi TC, Simiyu
+          </p>
+          <div class="hero-actions">
+            <a href="#kuhusu" class="btn btn-primary">Kuhusu Shule</a>
+            <a href="#matokeo" class="btn btn-outline">Matokeo ya NECTA</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="image-placeholder hero-photo" role="img" aria-label="Jengo la BIASHARA BARIADI Secondary School">
+            <span>Jengo la BIASHARA BARIADI Secondary School</span>
+            <small>Weka picha ya mazingira ya shule hapa</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <span class="stat-value">2008</span>
+          <span class="stat-label">Ilianzishwa</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">Kidato cha I–IV</span>
+          <span class="stat-label">Ngazi (O-Level)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">96.4%</span>
+          <span class="stat-label">Ufaulu wa CSEE 2025</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">S2956</span>
+          <span class="stat-label">Kituo cha Mitihani NECTA</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="kuhusu" class="section">
+      <div class="container">
+        <h2 class="section-title">Kuhusu Shule</h2>
+
+        <div class="card history-card">
+          <h3>Historia Yetu</h3>
+          <p>
+            BIASHARA BARIADI Secondary School ilianzishwa mwaka 2008 kama shule ya sekondari ya serikali ya kutwa kupitia mpango wa maendeleo ya elimu ya sekondari na ushirikiano wa wananchi wa Kata ya Sima, Halmashauri ya Mji wa Bariadi, Mkoa wa Simiyu. Tangu kuanzishwa kwake, shule imekuwa nguzo muhimu ya kukuza vipaji na taaluma kwa vijana wa Bariadi, ikisajiliwa kama kituo cha mitihani cha NECTA namba <strong>S2956</strong>.
+          </p>
+        </div>
+
+        <div class="grid-2 mt-1">
+          <article class="card accent-border">
+            <h3>Dira (Vision)</h3>
+            <p>
+              Kuwa kituo cha mfano kinachotoa elimu bora, ujuzi wa kisasa na maadili mema katika Halmashauri ya Mji wa Bariadi na Mkoa wa Simiyu.
+            </p>
+          </article>
+          <article class="card accent-border">
+            <h3>Dhima (Mission)</h3>
+            <p>
+              Kuwajengea wanafunzi msingi imara wa kitaaluma, nidhamu na uwajibikaji kupitia ufundishaji makini na ushirikiano wa karibu kati ya walimu, wazazi na jamii.
+            </p>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Picha za Shule (Gallery)</h3>
+        <div class="grid-3">
+          <figure class="gallery-card">
+            <div class="image-placeholder">
+              <span>Nafasi ya picha</span>
+              <small>Majengo ya shule</small>
+            </div>
+            <figcaption>Majengo ya shule</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="image-placeholder">
+              <span>Nafasi ya picha</span>
+              <small>Wanafunzi</small>
+            </div>
+            <figcaption>Wanafunzi</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="image-placeholder">
+              <span>Nafasi ya picha</span>
+              <small>Madarasa</small>
+            </div>
+            <figcaption>Madarasa</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="taaluma" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Taaluma na Masomo</h2>
+        <p class="section-subtitle">
+          Shule inatoa elimu ya sekondari ya chini (O-Level), Kidato cha I–IV.
+        </p>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Masomo ya Msingi (Core Subjects)</h3>
+            <ul class="subject-list">
+              <li>Civics</li>
+              <li>History</li>
+              <li>Geography</li>
+              <li>Kiswahili</li>
+              <li>English Language</li>
+              <li>Biology</li>
+              <li>Basic Mathematics</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Masomo ya Sayansi na Biashara</h3>
+            <ul class="subject-list">
+              <li>Chemistry</li>
+              <li>Physics</li>
+              <li>Commerce &amp; Book-Keeping</li>
+            </ul>
+            <p class="note-text">
+              Kidato cha I–II husoma masomo ya msingi na ya uchaguzi. Kidato cha III–IV huendelea na masomo saba ya msingi pamoja na masomo ya mchepuo wa Sayansi au Biashara.
+            </p>
+          </article>
+        </div>
+
+        <div id="matokeo" class="results-wrapper">
+          <h3 class="subsection-title">Muhtasari wa Matokeo (NECTA — S2956)</h3>
+          <div class="grid-2">
+            <div class="card">
+              <div class="table-responsive">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>CSEE</th>
+                      <th>Ufaulu (Div I–IV)</th>
+                      <th>GPA ya Shule</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>2025</td>
+                      <td>96.4% (190 / 197)</td>
+                      <td>3.7543</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-note">
+                Mwaka 2025: watahiniwa waliofanya mtihani ni 197; waliofaulu Div I–IV ni 190.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="table-responsive">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Daraja (CSEE 2025)</th>
+                      <th>Idadi ya Wanafunzi</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Div I</td>
+                      <td>6</td>
+                    </tr>
+                    <tr>
+                      <td>Div II</td>
+                      <td>22</td>
+                    </tr>
+                    <tr>
+                      <td>Div III</td>
+                      <td>28</td>
+                    </tr>
+                    <tr>
+                      <td>Div IV</td>
+                      <td>134</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="official-links">
+            <a href="https://onlinesys.necta.go.tz/results/2025/csee/results/s2956.htm" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Matokeo Rasmi ya NECTA (S2956)
+            </a>
+            <a href="https://selform.tamisemi.go.tz" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              TAMISEMI Selform
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kujiunga" class="section">
+      <div class="container">
+        <h2 class="section-title">Kujiunga</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Kidato cha Kwanza</h3>
+            <p>
+              Wanafunzi wa Kidato cha Kwanza hupangiwa kupitia mfumo wa serikali (TAMISEMI) baada ya kuhitimu elimu ya msingi (Darasa la Saba).
+            </p>
+          </article>
+          <article class="card">
+            <h3>Uhamisho (Kidato cha I–III)</h3>
+            <p>
+              Uhamisho wa Kidato cha I–III hutegemea nafasi zilizopo na kufuata taratibu za uhamisho za serikali.
+            </p>
+          </article>
+        </div>
+        <p class="admission-note">
+          Kwa taarifa za sasa kuhusu kuripoti na mahitaji ya shule, wazazi na wageni wanaombwa kuwasiliana na ofisi ya shule moja kwa moja.
+        </p>
+      </div>
+    </section>
+
+    <section id="gharama" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Gharama na Ada (Cost)</h2>
+        <p class="section-subtitle">
+          Kwa mujibu wa sera ya Elimu Bila Malipo ya Serikali kwa shule za kutwa:
+        </p>
+        <div class="card">
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Huduma / Kipengele</th>
+                  <th>Gharama (Tsh)</th>
+                  <th>Maelezo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ada ya Masomo (Kidato cha I–IV)</td>
+                  <td><strong>0 Tsh</strong></td>
+                  <td>Inagharamiwa na Serikali (Elimu Bila Malipo)</td>
+                </tr>
+                <tr>
+                  <td>Fomu ya Kujiunga / Usajili</td>
+                  <td><strong>0 Tsh</strong></td>
+                  <td>Inatolewa bure ofisini kwa wanafunzi waliochaguliwa</td>
+                </tr>
+                <tr>
+                  <td>Uendeshaji wa Tovuti Hii</td>
+                  <td><strong>0 Tsh</strong></td>
+                  <td>Imetengenezwa na kuhifadhiwa bure kupitia GitHub Pages</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mawasiliano" class="section">
+      <div class="container">
+        <h2 class="section-title">Wasiliana na Shule</h2>
+        <div class="card contact-card">
+          <h3>Mawasiliano</h3>
+          <div class="contact-grid">
+            <div>
+              <p class="contact-label">Mahali</p>
+              <p>Kata ya Sima, Halmashauri ya Mji wa Bariadi, Mkoa wa Simiyu, Tanzania.</p>
+            </div>
+            <div>
+              <p class="contact-label">Simu</p>
+              <p>+255 625 152 146</p>
+            </div>
+            <div>
+              <p class="contact-label">Barua pepe</p>
+              <p>info@biasharabariadisec.ac.tz</p>
+            </div>
+            <div>
+              <p class="contact-label">Saa za ofisi</p>
+              <p>Jumatatu hadi Ijumaa, 07:30–15:30</p>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:+255625152146" class="btn btn-primary">Piga simu</a>
+            <a href="mailto:info@biasharabariadisec.ac.tz" class="btn btn-outline">Tuma barua pepe</a>
+            <a href="https://maps.google.com/?q=Biashara+Bariadi+Secondary+School+Simiyu" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Fungua kwenye Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">BIASHARA BARIADI Secondary School (S2956)</p>
+        <p class="footer-address">Kata ya Sima, Halmashauri ya Mji wa Bariadi, Mkoa wa Simiyu, Tanzania.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Viungo vya chini">
+        <a href="#mwanzo">Mwanzo</a>
+        <a href="#kuhusu">Kuhusu Shule</a>
+        <a href="#taaluma">Taaluma</a>
+        <a href="#kujiunga">Kujiunga</a>
+        <a href="#gharama">Gharama</a>
+        <a href="#mawasiliano">Mawasiliano</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 BIASHARA BARIADI Secondary School. Imeandaliwa na Veronica Jidai Lenda (Alumni — S2956.0147.2021).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
