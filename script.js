@@ -1,16 +1,45 @@
-const navToggle = document.getElementById("navToggle");
-const siteNav = document.getElementById("siteNav");
+const menuBtn = document.getElementById("menuBtn");
+const primaryNav = document.getElementById("primaryNav");
+const scrollProgress = document.getElementById("scrollProgress");
+const navLinks = primaryNav ? [...primaryNav.querySelectorAll("a")] : [];
+const sections = navLinks
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
 
-if (navToggle && siteNav) {
-  navToggle.addEventListener("click", () => {
-    const isOpen = siteNav.classList.toggle("open");
-    navToggle.setAttribute("aria-expanded", String(isOpen));
+if (menuBtn && primaryNav) {
+  menuBtn.addEventListener("click", () => {
+    const open = primaryNav.classList.toggle("is-open");
+    menuBtn.setAttribute("aria-expanded", String(open));
   });
 
-  siteNav.querySelectorAll("a").forEach((link) => {
+  navLinks.forEach((link) => {
     link.addEventListener("click", () => {
-      siteNav.classList.remove("open");
-      navToggle.setAttribute("aria-expanded", "false");
+      primaryNav.classList.remove("is-open");
+      menuBtn.setAttribute("aria-expanded", "false");
     });
   });
 }
+
+function updateScrollUI() {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+  if (scrollProgress) {
+    const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+    scrollProgress.style.width = `${pct}%`;
+  }
+
+  let currentId = sections[0]?.id || "";
+  for (const section of sections) {
+    if (scrollTop >= section.offsetTop - 130) {
+      currentId = section.id;
+    }
+  }
+
+  navLinks.forEach((link) => {
+    link.classList.toggle("is-active", link.getAttribute("href") === `#${currentId}`);
+  });
+}
+
+window.addEventListener("scroll", updateScrollUI, { passive: true });
+updateScrollUI();
