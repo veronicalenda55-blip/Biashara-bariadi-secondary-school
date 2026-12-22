@@ -2,10 +2,11 @@
 Informational website for Biashara Bariadi Secondary School (NECTA S2956), Bariadi, Simiyu — built by Veronica Jidai Lenda (0 Tsh).
 # Biashara Bariadi Secondary School (S2956)
 
-Tovuti ya taarifa ya **Biashara Bariadi Secondary School**, shule ya serikali ya kutwa (Kidato cha I–IV) iliyopo Bariadi TC, Mkoa wa Simiyu, Tanzania.
+# Biashara Bariadi Secondary School — Web Portal (`S2956`)
 
-- **Imeandaliwa na:** Veronica Jidai Lenda (Index: `S2956.0147.2021`)
-- **Kituo cha NECTA:** `S2956`
-- **Gharama (Cost):** `0 Tsh` (HTML5, CSS3, JavaScript & GitHub Pages)
-- **Sehemu za Tovuti:** Mwanzo, Kuhusu Shule, Taaluma na Matokeo, Kujiunga, Gharama, na Mawasiliano.
-- **Link ya Tovuti (baada ya kuwasha Pages):** `https://veronicalenda55-blip.github.io/Biashara-bariadi-secondary-school/`
+A lightweight, mobile-first informational portal for **Biashara Bariadi Secondary School**, a public day secondary school (Forms I–IV) in Sima Ward, Bariadi Town Council, Simiyu Region, Tanzania.
+
+- **Prepared by:** Veronica Jidai Lenda (Alumna, Index: `S2956.0147.2021`)
+- **Exam Centre:** `S2956` (NECTA CSEE)
+- **Operating Cost:** `0 Tsh` (Static HTML, CSS, JavaScript & GitHub Pages)
+- **Layout & UX:** English interface, deep navy & warm gold visual system, keyboard-accessible navigation, reading progress indicator, and responsive cards.
